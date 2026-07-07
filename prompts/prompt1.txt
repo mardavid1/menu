@@ -1,0 +1,36 @@
+PROMPT INICIAL:
+
+Actúa como un diseñador web y desarrollador frontend experto en HTML y CSS.
+Necesito crear una página llamada index.html que funcione como menú principal para mostrar todos los proyectos que he desarrollado en el curso de programación KrakeDev.
+
+La página debe incluir:
+- Dos hipervínculos a mis proyectos publicados en Vercel:
+  1. Juego de Limones: https://juego-limones-sepia.vercel.app/
+  2. Juego Cazando: https://juego-cazando-bay-beta.vercel.app/
+- Nombre del autor: Marco Narváez.
+- Nickname: @marconarvaez20.
+- Un avatar o logo personal sencillo.
+- Nombre del curso: Programación KrakeDev.
+- Una breve descripción de los proyectos.
+- Un diseño visual moderno, ordenado, atractivo y responsivo.
+- Estilos en un archivo CSS separado llamado diseno.css.
+
+Genera el código completo de index.html y diseno.css, separado y listo para copiar y pegar.
+
+
+PROMPT DE SEGUIMIENTO 1:
+
+Mejora el diseño visual de la página para que no se vea básica.
+Agrega tarjetas para cada proyecto, colores modernos, efectos hover, una estructura centrada, un avatar con mis iniciales y un diseño responsivo para celular.
+
+
+PROMPT DE SEGUIMIENTO 2:
+
+Corrige mi código HTML actual para que cumpla con los requisitos del profesor.
+Mantén los enlaces a mis juegos en Vercel, pero agrega nombre completo, nickname, curso, descripción, avatar y una mejor estructura visual.
+
+
+PROMPT DE SEGUIMIENTO 3:
+
+Ayúdame a corregir la estructura del reto.
+Necesito crear una carpeta llamada prompts y dentro un archivo llamado prompt1.txt, donde registre el prompt inicial y los prompts de seguimiento usados para generar la interfaz visual con IA.
