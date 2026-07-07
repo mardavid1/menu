@@ -1,58 +1,130 @@
-body {
+* {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
+}
+
+body {
     font-family: Arial, Helvetica, sans-serif;
-    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: white;
+}
+
+.contenedor {
     min-height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
+    padding: 30px;
 }
 
-.contenedor {
-    background-color: white;
-    width: 400px;
-    padding: 30px;
-    border-radius: 20px;
+.tarjeta {
+    width: 100%;
+    max-width: 950px;
+    background: rgba(255, 255, 255, 0.12);
+    padding: 40px;
+    border-radius: 25px;
     text-align: center;
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+}
+
+.avatar {
+    width: 90px;
+    height: 90px;
+    background-color: #ffd166;
+    color: #0f2027;
+    border-radius: 50%;
+    margin: 0 auto 20px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 32px;
+    font-weight: bold;
 }
 
 h1 {
-    color: #1e3c72;
+    font-size: 42px;
     margin-bottom: 15px;
 }
 
+.autor,
+.curso {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
 .descripcion {
-    color: #555;
-    font-size: 16px;
-    line-height: 1.5;
-    margin-bottom: 25px;
+    max-width: 750px;
+    margin: 25px auto;
+    font-size: 17px;
+    line-height: 1.6;
 }
 
 .juegos {
     display: flex;
-    flex-direction: column;
-    gap: 15px;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 35px;
 }
 
-.juegos a {
+.card-juego {
+    width: 330px;
+    background-color: white;
+    color: #0f2027;
+    padding: 25px;
+    border-radius: 18px;
+    text-align: left;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s;
+}
+
+.card-juego:hover {
+    transform: translateY(-8px);
+}
+
+.card-juego h2 {
+    color: #2c5364;
+    margin-bottom: 15px;
+}
+
+.card-juego p {
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.card-juego a {
+    display: inline-block;
     text-decoration: none;
-    background-color: #2a5298;
+    background-color: #2c5364;
     color: white;
-    padding: 15px;
-    border-radius: 12px;
+    padding: 12px 18px;
+    border-radius: 10px;
     font-weight: bold;
-    transition: 0.3s;
 }
 
-.juegos a:hover {
-    background-color: #1e3c72;
-    transform: scale(1.05);
+.card-juego a:hover {
+    background-color: #203a43;
 }
 
-.autor {
-    margin-top: 25px;
-    color: #333;
-    font-weight: bold;
+footer {
+    margin-top: 35px;
+    font-size: 14px;
+    color: #eeeeee;
+}
+
+@media (max-width: 700px) {
+    .tarjeta {
+        padding: 25px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    .card-juego {
+        width: 100%;
+    }
 }
